@@ -542,6 +542,8 @@ def telemetry(json_output: bool):
     from talos_agent.telemetry import TelemetryCollector
     from talos_agent.circuit_breaker import cb_registry
 
+import utils.transport
+import utils.session
     ensure_app_dir()
     db = LocalDB()
 
